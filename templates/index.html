@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+  <title>OAUTH 2.0 APP</title>
+  <link type="text/css" rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <h1>Welcome to my OAUTH 2.0 APP</h1>
+
+  <p>
+    Clicking the button below will redirect you to a
+    google account login page. A request to access your
+    email and profile will be done. After agreeing you will be redirected
+    to a page showing the retrieved information: First Name, Last Name and State
+    Variable.
+  </p>
+<button onclick="window.location.href='{{oauth_url}}'">
+  Google Login
+</button>
+</body>
+</html>
